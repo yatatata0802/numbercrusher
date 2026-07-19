@@ -1,0 +1,6 @@
+{
+  "name": "ナンバー・クラッシャー ～ひらめき図鑑の大冒険～",
+  "description": "小学生向けの楽しく学べる算数パズルRPG！数字をクラッシュして、100種類のひらめき図鑑を完成させよう！モフリンが関西弁で全力応援してくれるで！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
